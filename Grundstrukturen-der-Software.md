@@ -1,0 +1,1 @@
+Hier findet ihr hilfreiche Grundkonstrukte, die euch zeigen, wie bestimmte Probleme über Algorithmen angegangen werden können und allgemein welche Grundstrukturen es denn alles gibt.
